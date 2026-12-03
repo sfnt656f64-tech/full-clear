@@ -1,24 +1,24 @@
 {
   "1001": {
     "name": "Boots",
-    "nameFr": "Bottes",
     "cost": 300,
+    "nameFr": "Bottes",
     "boots": true
   },
   "1004": {
     "name": "Faerie Charm",
-    "nameFr": "Charme féérique",
-    "cost": 200
+    "cost": 200,
+    "nameFr": "Charme féérique"
   },
   "1006": {
     "name": "Rejuvenation Bead",
-    "nameFr": "Collier rafraîchissant",
-    "cost": 300
+    "cost": 300,
+    "nameFr": "Collier rafraîchissant"
   },
   "1011": {
     "name": "Giant's Belt",
-    "nameFr": "Ceinture du géant",
     "cost": 900,
+    "nameFr": "Ceinture du géant",
     "from": [
       "1028"
     ],
@@ -26,36 +26,36 @@
   },
   "1018": {
     "name": "Cloak of Agility",
-    "nameFr": "Cape d'agilité",
-    "cost": 600
+    "cost": 600,
+    "nameFr": "Cape d'agilité"
   },
   "1026": {
     "name": "Blasting Wand",
-    "nameFr": "Baguette explosive",
     "cost": 850,
+    "nameFr": "Baguette explosive",
     "ap": 45
   },
   "1027": {
     "name": "Sapphire Crystal",
-    "nameFr": "Cristal de saphir",
-    "cost": 300
+    "cost": 300,
+    "nameFr": "Cristal de saphir"
   },
   "1028": {
     "name": "Ruby Crystal",
-    "nameFr": "Cristal de rubis",
     "cost": 400,
+    "nameFr": "Cristal de rubis",
     "hp": 150
   },
   "1029": {
     "name": "Cloth Armor",
-    "nameFr": "Armure d'étoffe",
     "cost": 300,
+    "nameFr": "Armure d'étoffe",
     "armor": 15
   },
   "1031": {
     "name": "Chain Vest",
-    "nameFr": "Cotte de mailles",
     "cost": 800,
+    "nameFr": "Cotte de mailles",
     "from": [
       "1029"
     ],
@@ -63,51 +63,51 @@
   },
   "1033": {
     "name": "Null-Magic Mantle",
-    "nameFr": "Cape de néant",
     "cost": 400,
+    "nameFr": "Cape de néant",
     "mr": 20
   },
   "1036": {
     "name": "Long Sword",
-    "nameFr": "Épée longue",
     "cost": 350,
+    "nameFr": "Épée longue",
     "ad": 10
   },
   "1037": {
     "name": "Pickaxe",
-    "nameFr": "Pioche",
     "cost": 875,
+    "nameFr": "Pioche",
     "ad": 25
   },
   "1038": {
     "name": "B. F. Sword",
-    "nameFr": "BF Glaive",
     "cost": 1300,
+    "nameFr": "BF Glaive",
     "ad": 40
   },
   "1042": {
     "name": "Dagger",
-    "nameFr": "Dague",
-    "cost": 250
+    "cost": 250,
+    "nameFr": "Dague"
   },
   "1043": {
     "name": "Recurve Bow",
-    "nameFr": "Arc courbe",
     "cost": 700,
+    "nameFr": "Arc courbe",
     "from": [
       "1042"
     ]
   },
   "1052": {
     "name": "Amplifying Tome",
-    "nameFr": "Tome d'amplification",
     "cost": 400,
+    "nameFr": "Tome d'amplification",
     "ap": 20
   },
   "1053": {
     "name": "Vampiric Scepter",
-    "nameFr": "Sceptre vampirique",
     "cost": 900,
+    "nameFr": "Sceptre vampirique",
     "from": [
       "1036"
     ],
@@ -116,29 +116,29 @@
   },
   "1054": {
     "name": "Doran's Shield",
-    "nameFr": "Bouclier de Doran",
     "cost": 450,
+    "nameFr": "Bouclier de Doran",
     "hp": 110
   },
   "1055": {
     "name": "Doran's Blade",
-    "nameFr": "Lame de Doran",
     "cost": 450,
+    "nameFr": "Lame de Doran",
     "ad": 10,
     "hp": 80,
     "heal": true
   },
   "1056": {
     "name": "Doran's Ring",
-    "nameFr": "Anneau de Doran",
     "cost": 400,
+    "nameFr": "Anneau de Doran",
     "ap": 18,
     "hp": 90
   },
   "1057": {
     "name": "Negatron Cloak",
-    "nameFr": "Manteau de Négatron",
     "cost": 850,
+    "nameFr": "Manteau de Négatron",
     "from": [
       "1033"
     ],
@@ -146,77 +146,77 @@
   },
   "1058": {
     "name": "Needlessly Large Rod",
-    "nameFr": "Baguette trop grosse",
     "cost": 1200,
+    "nameFr": "Baguette trop grosse",
     "ap": 65
   },
   "1082": {
     "name": "Dark Seal",
-    "nameFr": "Sceau noir",
     "cost": 350,
+    "nameFr": "Sceau noir",
     "ap": 15,
     "hp": 50
   },
   "1083": {
     "name": "Cull",
-    "nameFr": "Abatteur",
     "cost": 450,
+    "nameFr": "Abatteur",
     "ad": 7
   },
   "1086": {
     "name": "Doran's Bow",
-    "nameFr": "Arc de Doran",
     "cost": 400,
+    "nameFr": "Arc de Doran",
     "ad": 7,
     "heal": true
   },
   "1101": {
     "name": "Scorchclaw Pup",
-    "nameFr": "Bébé Chardent",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Chardent"
   },
   "1102": {
     "name": "Gustwalker Hatchling",
-    "nameFr": "Bébé Saute-nuages",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Saute-nuages"
   },
   "1103": {
     "name": "Mosstomper Seedling",
-    "nameFr": "Bébé Ixamandre",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Ixamandre"
   },
   "1105": {
     "name": "Mosstomper Seedling",
-    "nameFr": "Bébé Ixamandre",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Ixamandre"
   },
   "1106": {
     "name": "Gustwalker Hatchling",
-    "nameFr": "Bébé Saute-nuages",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Saute-nuages"
   },
   "1107": {
     "name": "Scorchclaw Pup",
-    "nameFr": "Bébé Chardent",
-    "cost": 450
+    "cost": 450,
+    "nameFr": "Bébé Chardent"
   },
   "1120": {
     "name": "Doran's Helm",
-    "nameFr": "Casque de Doran",
     "cost": 450,
+    "nameFr": "Casque de Doran",
     "armor": 8,
     "mr": 8,
     "hp": 150
   },
   "2003": {
     "name": "Health Potion",
-    "nameFr": "Potion de soin",
-    "cost": 50
+    "cost": 50,
+    "nameFr": "Potion de soin"
   },
   "2019": {
     "name": "Steel Sigil",
-    "nameFr": "Sceau d'acier",
     "cost": 1100,
+    "nameFr": "Sceau d'acier",
     "from": [
       "1029",
       "1036",
@@ -227,8 +227,8 @@
   },
   "2020": {
     "name": "The Brutalizer",
-    "nameFr": "Brutaliseur",
     "cost": 1337,
+    "nameFr": "Brutaliseur",
     "from": [
       "2022",
       "1037"
@@ -237,8 +237,8 @@
   },
   "2021": {
     "name": "Tunneler",
-    "nameFr": "Foreuse",
     "cost": 1150,
+    "nameFr": "Foreuse",
     "from": [
       "1036",
       "1028"
@@ -248,29 +248,29 @@
   },
   "2022": {
     "name": "Glowing Mote",
-    "nameFr": "Poussière luisante",
-    "cost": 250
+    "cost": 250,
+    "nameFr": "Poussière luisante"
   },
   "2031": {
     "name": "Refillable Potion",
-    "nameFr": "Potion rechargeable",
-    "cost": 150
+    "cost": 150,
+    "nameFr": "Potion rechargeable"
   },
   "2051": {
     "name": "Guardian's Horn",
-    "nameFr": "Corne du gardien",
     "cost": 950,
+    "nameFr": "Corne du gardien",
     "hp": 150
   },
   "2055": {
     "name": "Control Ward",
-    "nameFr": "Balise de contrôle",
-    "cost": 75
+    "cost": 75,
+    "nameFr": "Balise de contrôle"
   },
   "2065": {
     "name": "Shurelya's Battlesong",
-    "nameFr": "Chant de guerre de Shurelya",
     "cost": 2200,
+    "nameFr": "Chant de guerre de Shurelya",
     "from": [
       "3113",
       "4642"
@@ -279,29 +279,29 @@
   },
   "2138": {
     "name": "Elixir of Iron",
-    "nameFr": "Élixir de fer",
-    "cost": 500
+    "cost": 500,
+    "nameFr": "Élixir de fer"
   },
   "2139": {
     "name": "Elixir of Sorcery",
-    "nameFr": "Élixir de sorcellerie",
-    "cost": 500
+    "cost": 500,
+    "nameFr": "Élixir de sorcellerie"
   },
   "2140": {
     "name": "Elixir of Wrath",
-    "nameFr": "Élixir de rage",
     "cost": 500,
+    "nameFr": "Élixir de rage",
     "heal": true
   },
   "2141": {
     "name": "Cappa Juice",
-    "nameFr": "Jus chapi-chapo",
-    "cost": 300
+    "cost": 300,
+    "nameFr": "Jus chapi-chapo"
   },
   "2420": {
     "name": "Seeker's Armguard",
-    "nameFr": "Protège-bras du savant",
     "cost": 1600,
+    "nameFr": "Protège-bras du savant",
     "from": [
       "1052",
       "1029",
@@ -312,8 +312,8 @@
   },
   "2421": {
     "name": "Shattered Armguard",
-    "nameFr": "Protège-bras pulvérisé",
     "cost": 1600,
+    "nameFr": "Protège-bras pulvérisé",
     "from": [
       "1052",
       "1029",
@@ -324,8 +324,8 @@
   },
   "2501": {
     "name": "Overlord's Bloodmail",
-    "nameFr": "Armure sanguine",
     "cost": 3300,
+    "nameFr": "Armure sanguine",
     "from": [
       "2021",
       "2021"
@@ -335,8 +335,8 @@
   },
   "2502": {
     "name": "Unending Despair",
-    "nameFr": "Désespoir infini",
     "cost": 2800,
+    "nameFr": "Désespoir infini",
     "from": [
       "1031",
       "3067",
@@ -347,8 +347,8 @@
   },
   "2503": {
     "name": "Blackfire Torch",
-    "nameFr": "Torche noire",
     "cost": 2800,
+    "nameFr": "Torche noire",
     "from": [
       "3802",
       "2508"
@@ -357,8 +357,8 @@
   },
   "2504": {
     "name": "Kaenic Rookern",
-    "nameFr": "Rookern kaénique",
     "cost": 2900,
+    "nameFr": "Rookern kaénique",
     "from": [
       "3211",
       "1057"
@@ -368,8 +368,8 @@
   },
   "2508": {
     "name": "Fated Ashes",
-    "nameFr": "Cendres fatidiques",
     "cost": 900,
+    "nameFr": "Cendres fatidiques",
     "from": [
       "1052"
     ],
@@ -377,8 +377,8 @@
   },
   "2510": {
     "name": "Dusk and Dawn",
-    "nameFr": "Aube et crépuscule",
     "cost": 3100,
+    "nameFr": "Aube et crépuscule",
     "from": [
       "3057",
       "1026",
@@ -390,8 +390,8 @@
   },
   "2512": {
     "name": "Fiendhunter Bolts",
-    "nameFr": "Chasseur de monstres",
     "cost": 2650,
+    "nameFr": "Chasseur de monstres",
     "from": [
       "3086",
       "3144"
@@ -399,8 +399,8 @@
   },
   "2517": {
     "name": "Endless Hunger",
-    "nameFr": "Faim insatiable",
     "cost": 3100,
+    "nameFr": "Faim insatiable",
     "from": [
       "3133",
       "1037",
@@ -411,8 +411,8 @@
   },
   "2520": {
     "name": "Bastionbreaker",
-    "nameFr": "Briseur de bastion",
     "cost": 3000,
+    "nameFr": "Briseur de bastion",
     "from": [
       "2020",
       "3134"
@@ -421,8 +421,8 @@
   },
   "2522": {
     "name": "Actualizer",
-    "nameFr": "Actualisateur",
     "cost": 2800,
+    "nameFr": "Actualisateur",
     "from": [
       "3802",
       "1026"
@@ -431,8 +431,8 @@
   },
   "2523": {
     "name": "Hexoptics C44",
-    "nameFr": "Lunettes Hextech C44",
     "cost": 2800,
+    "nameFr": "Lunettes Hextech C44",
     "from": [
       "1037",
       "6670",
@@ -442,8 +442,8 @@
   },
   "2524": {
     "name": "Bandlepipes",
-    "nameFr": "Flûtes de Bandle",
     "cost": 2300,
+    "nameFr": "Flûtes de Bandle",
     "from": [
       "3067",
       "1029",
@@ -455,8 +455,8 @@
   },
   "2525": {
     "name": "Protoplasm Harness",
-    "nameFr": "Harnais protoplasmique",
     "cost": 2600,
+    "nameFr": "Harnais protoplasmique",
     "from": [
       "3067",
       "1011"
@@ -465,8 +465,8 @@
   },
   "2526": {
     "name": "Whispering Circlet",
-    "nameFr": "Diadème des murmures",
     "cost": 2250,
+    "nameFr": "Diadème des murmures",
     "from": [
       "3114",
       "1028",
@@ -476,8 +476,8 @@
   },
   "3003": {
     "name": "Archangel's Staff",
-    "nameFr": "Bâton de l'archange",
     "cost": 2900,
+    "nameFr": "Bâton de l'archange",
     "from": [
       "3070",
       "3802",
@@ -487,8 +487,8 @@
   },
   "3004": {
     "name": "Manamune",
-    "nameFr": "Manamune",
     "cost": 2900,
+    "nameFr": "Manamune",
     "from": [
       "3070",
       "3133",
@@ -498,8 +498,8 @@
   },
   "3006": {
     "name": "Berserker's Greaves",
-    "nameFr": "Jambières du berzerker",
     "cost": 1100,
+    "nameFr": "Jambières du berzerker",
     "from": [
       "1001",
       "1042",
@@ -509,8 +509,8 @@
   },
   "3008": {
     "name": "Gluttonous Greaves",
-    "nameFr": "Jambières gloutonnes",
     "cost": 1100,
+    "nameFr": "Jambières gloutonnes",
     "from": [
       "1001"
     ],
@@ -519,8 +519,8 @@
   },
   "3009": {
     "name": "Boots of Swiftness",
-    "nameFr": "Bottes de célérité",
     "cost": 1000,
+    "nameFr": "Bottes de célérité",
     "from": [
       "1001"
     ],
@@ -528,8 +528,8 @@
   },
   "3020": {
     "name": "Sorcerer's Shoes",
-    "nameFr": "Chaussures de sorcier",
     "cost": 1100,
+    "nameFr": "Chaussures de sorcier",
     "from": [
       "1001"
     ],
@@ -537,8 +537,8 @@
   },
   "3024": {
     "name": "Glacial Buckler",
-    "nameFr": "Bouclier glacial",
     "cost": 900,
+    "nameFr": "Bouclier glacial",
     "from": [
       "1029",
       "1027",
@@ -548,8 +548,8 @@
   },
   "3026": {
     "name": "Guardian Angel",
-    "nameFr": "Ange gardien",
     "cost": 3200,
+    "nameFr": "Ange gardien",
     "from": [
       "2019",
       "1038"
@@ -559,8 +559,8 @@
   },
   "3031": {
     "name": "Infinity Edge",
-    "nameFr": "Lame d'infini",
     "cost": 3500,
+    "nameFr": "Lame d'infini",
     "from": [
       "1038",
       "1037",
@@ -570,8 +570,8 @@
   },
   "3032": {
     "name": "Yun Tal Wildarrows",
-    "nameFr": "Flèches des Yun Tal",
     "cost": 3000,
+    "nameFr": "Flèches des Yun Tal",
     "from": [
       "1038",
       "3144",
@@ -581,8 +581,8 @@
   },
   "3033": {
     "name": "Mortal Reminder",
-    "nameFr": "Rappel mortel",
     "cost": 3000,
+    "nameFr": "Rappel mortel",
     "from": [
       "3123",
       "3035",
@@ -592,8 +592,8 @@
   },
   "3035": {
     "name": "Last Whisper",
-    "nameFr": "Dernier souffle",
     "cost": 1450,
+    "nameFr": "Dernier souffle",
     "from": [
       "1036",
       "1036"
@@ -602,8 +602,8 @@
   },
   "3036": {
     "name": "Lord Dominik's Regards",
-    "nameFr": "Salutations de Dominik",
     "cost": 3300,
+    "nameFr": "Salutations de Dominik",
     "from": [
       "3035",
       "6670"
@@ -612,8 +612,8 @@
   },
   "3041": {
     "name": "Mejai's Soulstealer",
-    "nameFr": "Voleur d'âmes de Mejai",
     "cost": 1500,
+    "nameFr": "Voleur d'âmes de Mejai",
     "from": [
       "1082"
     ],
@@ -622,8 +622,8 @@
   },
   "3044": {
     "name": "Phage",
-    "nameFr": "Phage",
     "cost": 1100,
+    "nameFr": "Phage",
     "from": [
       "1028",
       "1036"
@@ -633,8 +633,8 @@
   },
   "3046": {
     "name": "Phantom Dancer",
-    "nameFr": "Danseur fantôme",
     "cost": 2650,
+    "nameFr": "Danseur fantôme",
     "from": [
       "1042",
       "3086",
@@ -643,8 +643,8 @@
   },
   "3047": {
     "name": "Plated Steelcaps",
-    "nameFr": "Coques en acier",
     "cost": 1200,
+    "nameFr": "Coques en acier",
     "from": [
       "1001",
       "1029"
@@ -654,8 +654,8 @@
   },
   "3050": {
     "name": "Zeke's Convergence",
-    "nameFr": "Convergence de Zeke",
     "cost": 2200,
+    "nameFr": "Convergence de Zeke",
     "from": [
       "3067",
       "1029",
@@ -667,8 +667,8 @@
   },
   "3051": {
     "name": "Hearthbound Axe",
-    "nameFr": "Hache d'Âtrinsèque",
     "cost": 1200,
+    "nameFr": "Hache d'Âtrinsèque",
     "from": [
       "1036",
       "1042",
@@ -678,8 +678,8 @@
   },
   "3053": {
     "name": "Sterak's Gage",
-    "nameFr": "Gage de Sterak",
     "cost": 3200,
+    "nameFr": "Gage de Sterak",
     "from": [
       "1037",
       "2021",
@@ -689,16 +689,16 @@
   },
   "3057": {
     "name": "Sheen",
-    "nameFr": "Brillance",
     "cost": 900,
+    "nameFr": "Brillance",
     "from": [
       "2022"
     ]
   },
   "3065": {
     "name": "Spirit Visage",
-    "nameFr": "Visage spirituel",
     "cost": 2700,
+    "nameFr": "Visage spirituel",
     "from": [
       "3211",
       "3067"
@@ -708,8 +708,8 @@
   },
   "3066": {
     "name": "Winged Moonplate",
-    "nameFr": "Plaque de lune ailée",
     "cost": 800,
+    "nameFr": "Plaque de lune ailée",
     "from": [
       "1028"
     ],
@@ -717,8 +717,8 @@
   },
   "3067": {
     "name": "Kindlegem",
-    "nameFr": "Gemme exaltante",
     "cost": 800,
+    "nameFr": "Gemme exaltante",
     "from": [
       "1028",
       "2022"
@@ -727,8 +727,8 @@
   },
   "3068": {
     "name": "Sunfire Aegis",
-    "nameFr": "Égide solaire",
     "cost": 2800,
+    "nameFr": "Égide solaire",
     "from": [
       "6660",
       "1031",
@@ -739,13 +739,13 @@
   },
   "3070": {
     "name": "Tear of the Goddess",
-    "nameFr": "Larme de la déesse",
-    "cost": 400
+    "cost": 400,
+    "nameFr": "Larme de la déesse"
   },
   "3071": {
     "name": "Black Cleaver",
-    "nameFr": "Couperet noir",
     "cost": 3000,
+    "nameFr": "Couperet noir",
     "from": [
       "3044",
       "3067",
@@ -756,8 +756,8 @@
   },
   "3072": {
     "name": "Bloodthirster",
-    "nameFr": "Soif-de-sang",
     "cost": 3400,
+    "nameFr": "Soif-de-sang",
     "from": [
       "1038",
       "1037",
@@ -768,8 +768,8 @@
   },
   "3073": {
     "name": "Experimental Hexplate",
-    "nameFr": "Hexplaque expérimentale",
     "cost": 3000,
+    "nameFr": "Hexplaque expérimentale",
     "from": [
       "2021",
       "1042",
@@ -780,8 +780,8 @@
   },
   "3074": {
     "name": "Ravenous Hydra",
-    "nameFr": "Hydre vorace",
     "cost": 3300,
+    "nameFr": "Hydre vorace",
     "from": [
       "3077",
       "1053",
@@ -792,8 +792,8 @@
   },
   "3075": {
     "name": "Thornmail",
-    "nameFr": "Cotte épineuse",
     "cost": 2450,
+    "nameFr": "Cotte épineuse",
     "from": [
       "3076",
       "1031",
@@ -804,8 +804,8 @@
   },
   "3076": {
     "name": "Bramble Vest",
-    "nameFr": "Armure roncière",
     "cost": 800,
+    "nameFr": "Armure roncière",
     "from": [
       "1029",
       "1029"
@@ -814,8 +814,8 @@
   },
   "3077": {
     "name": "Tiamat",
-    "nameFr": "Tiamat",
     "cost": 1200,
+    "nameFr": "Tiamat",
     "from": [
       "1036",
       "1036"
@@ -824,8 +824,8 @@
   },
   "3078": {
     "name": "Trinity Force",
-    "nameFr": "Force de la trinité",
     "cost": 3333,
+    "nameFr": "Force de la trinité",
     "from": [
       "3057",
       "3044",
@@ -836,8 +836,8 @@
   },
   "3082": {
     "name": "Warden's Mail",
-    "nameFr": "Mailles du gardien",
     "cost": 1000,
+    "nameFr": "Mailles du gardien",
     "from": [
       "1029",
       "1029"
@@ -846,8 +846,8 @@
   },
   "3083": {
     "name": "Warmog's Armor",
-    "nameFr": "Armure de Warmog",
     "cost": 3100,
+    "nameFr": "Armure de Warmog",
     "from": [
       "1011",
       "1011",
@@ -857,8 +857,8 @@
   },
   "3084": {
     "name": "Heartsteel",
-    "nameFr": "Cœuracier",
     "cost": 3000,
+    "nameFr": "Cœuracier",
     "from": [
       "1011",
       "3801",
@@ -868,8 +868,8 @@
   },
   "3085": {
     "name": "Runaan's Hurricane",
-    "nameFr": "Ouragan de Runaan",
     "cost": 2650,
+    "nameFr": "Ouragan de Runaan",
     "from": [
       "3086",
       "3144"
@@ -877,8 +877,8 @@
   },
   "3086": {
     "name": "Zeal",
-    "nameFr": "Zèle",
     "cost": 1200,
+    "nameFr": "Zèle",
     "from": [
       "1018",
       "1042"
@@ -886,8 +886,8 @@
   },
   "3087": {
     "name": "Statikk Shiv",
-    "nameFr": "Poignard de Statikk",
     "cost": 3000,
+    "nameFr": "Poignard de Statikk",
     "from": [
       "3144",
       "3113",
@@ -898,8 +898,8 @@
   },
   "3089": {
     "name": "Rabadon's Deathcap",
-    "nameFr": "Coiffe de Rabadon",
     "cost": 3500,
+    "nameFr": "Coiffe de Rabadon",
     "from": [
       "1058",
       "1058"
@@ -908,8 +908,8 @@
   },
   "3091": {
     "name": "Wit's End",
-    "nameFr": "Au bout du rouleau",
     "cost": 2800,
+    "nameFr": "Au bout du rouleau",
     "from": [
       "1043",
       "1057",
@@ -919,8 +919,8 @@
   },
   "3094": {
     "name": "Rapid Firecannon",
-    "nameFr": "Canon ultrarapide",
     "cost": 2650,
+    "nameFr": "Canon ultrarapide",
     "from": [
       "3086",
       "3144"
@@ -928,8 +928,8 @@
   },
   "3095": {
     "name": "Stormrazor",
-    "nameFr": "Lame tempête",
     "cost": 3200,
+    "nameFr": "Lame tempête",
     "from": [
       "1038",
       "1018",
@@ -939,8 +939,8 @@
   },
   "3100": {
     "name": "Lich Bane",
-    "nameFr": "Fléau de liche",
     "cost": 2900,
+    "nameFr": "Fléau de liche",
     "from": [
       "3057",
       "3113",
@@ -950,8 +950,8 @@
   },
   "3102": {
     "name": "Banshee's Veil",
-    "nameFr": "Voile de la banshee",
     "cost": 3000,
+    "nameFr": "Voile de la banshee",
     "from": [
       "1058",
       "4632"
@@ -961,8 +961,8 @@
   },
   "3107": {
     "name": "Redemption",
-    "nameFr": "Rédemption",
     "cost": 2300,
+    "nameFr": "Rédemption",
     "from": [
       "3108",
       "3114"
@@ -971,8 +971,8 @@
   },
   "3108": {
     "name": "Fiendish Codex",
-    "nameFr": "Codex méphitique",
     "cost": 850,
+    "nameFr": "Codex méphitique",
     "from": [
       "1052",
       "2022"
@@ -981,8 +981,8 @@
   },
   "3109": {
     "name": "Knight's Vow",
-    "nameFr": "Vœu du chevalier",
     "cost": 2300,
+    "nameFr": "Vœu du chevalier",
     "from": [
       "3067",
       "1031",
@@ -993,8 +993,8 @@
   },
   "3110": {
     "name": "Frozen Heart",
-    "nameFr": "Cœur gelé",
     "cost": 2500,
+    "nameFr": "Cœur gelé",
     "from": [
       "3082",
       "3024"
@@ -1003,8 +1003,8 @@
   },
   "3111": {
     "name": "Mercury's Treads",
-    "nameFr": "Sandales de Mercure",
     "cost": 1250,
+    "nameFr": "Sandales de Mercure",
     "from": [
       "1001",
       "1033"
@@ -1014,15 +1014,15 @@
   },
   "3112": {
     "name": "Guardian's Orb",
-    "nameFr": "Orbe du gardien",
     "cost": 950,
+    "nameFr": "Orbe du gardien",
     "ap": 50,
     "hp": 150
   },
   "3113": {
     "name": "Aether Wisp",
-    "nameFr": "Feu follet éthéré",
     "cost": 900,
+    "nameFr": "Feu follet éthéré",
     "from": [
       "1052"
     ],
@@ -1030,16 +1030,16 @@
   },
   "3114": {
     "name": "Forbidden Idol",
-    "nameFr": "Idole interdite",
     "cost": 600,
+    "nameFr": "Idole interdite",
     "from": [
       "1004"
     ]
   },
   "3115": {
     "name": "Nashor's Tooth",
-    "nameFr": "Dent de Nashor",
     "cost": 2900,
+    "nameFr": "Dent de Nashor",
     "from": [
       "1043",
       "1026",
@@ -1049,8 +1049,8 @@
   },
   "3116": {
     "name": "Rylai's Crystal Scepter",
-    "nameFr": "Sceptre de Rylai",
     "cost": 2600,
+    "nameFr": "Sceptre de Rylai",
     "from": [
       "1026",
       "1011",
@@ -1061,8 +1061,8 @@
   },
   "3118": {
     "name": "Malignance",
-    "nameFr": "Malfaisance",
     "cost": 2700,
+    "nameFr": "Malfaisance",
     "from": [
       "3802",
       "1026"
@@ -1071,8 +1071,8 @@
   },
   "3119": {
     "name": "Winter's Approach",
-    "nameFr": "Approche de l'hiver",
     "cost": 2400,
+    "nameFr": "Approche de l'hiver",
     "from": [
       "3070",
       "1011",
@@ -1082,8 +1082,8 @@
   },
   "3123": {
     "name": "Executioner's Calling",
-    "nameFr": "Marque du bourreau",
     "cost": 800,
+    "nameFr": "Marque du bourreau",
     "from": [
       "1036"
     ],
@@ -1091,8 +1091,8 @@
   },
   "3124": {
     "name": "Guinsoo's Rageblade",
-    "nameFr": "Lame enragée de Guinsoo",
     "cost": 3000,
+    "nameFr": "Lame enragée de Guinsoo",
     "from": [
       "1052",
       "1043",
@@ -1103,8 +1103,8 @@
   },
   "3133": {
     "name": "Caulfield's Warhammer",
-    "nameFr": "Marteau de Caulfield",
     "cost": 1050,
+    "nameFr": "Marteau de Caulfield",
     "from": [
       "1036",
       "2022",
@@ -1114,8 +1114,8 @@
   },
   "3134": {
     "name": "Serrated Dirk",
-    "nameFr": "Dague dentelée",
     "cost": 1000,
+    "nameFr": "Dague dentelée",
     "from": [
       "1036",
       "1036"
@@ -1124,8 +1124,8 @@
   },
   "3135": {
     "name": "Void Staff",
-    "nameFr": "Bâton du vide",
     "cost": 3000,
+    "nameFr": "Bâton du vide",
     "from": [
       "4630",
       "1026"
@@ -1134,8 +1134,8 @@
   },
   "3137": {
     "name": "Cryptbloom",
-    "nameFr": "Fleur de crypte",
     "cost": 3000,
+    "nameFr": "Fleur de crypte",
     "from": [
       "4630",
       "3108",
@@ -1145,8 +1145,8 @@
   },
   "3139": {
     "name": "Mercurial Scimitar",
-    "nameFr": "Cimeterre mercuriel",
     "cost": 3200,
+    "nameFr": "Cimeterre mercuriel",
     "from": [
       "3140",
       "1037",
@@ -1158,8 +1158,8 @@
   },
   "3140": {
     "name": "Quicksilver Sash",
-    "nameFr": "Ceinture de mercure",
     "cost": 1300,
+    "nameFr": "Ceinture de mercure",
     "from": [
       "1033"
     ],
@@ -1167,8 +1167,8 @@
   },
   "3142": {
     "name": "Youmuu's Ghostblade",
-    "nameFr": "Lame spectre de Youmuu",
     "cost": 2800,
+    "nameFr": "Lame spectre de Youmuu",
     "from": [
       "3134",
       "6690",
@@ -1178,8 +1178,8 @@
   },
   "3143": {
     "name": "Randuin's Omen",
-    "nameFr": "Présage de Randuin",
     "cost": 2700,
+    "nameFr": "Présage de Randuin",
     "from": [
       "3082",
       "1011"
@@ -1189,8 +1189,8 @@
   },
   "3144": {
     "name": "Scout's Slingshot",
-    "nameFr": "Fronde de l'éclaireur",
     "cost": 600,
+    "nameFr": "Fronde de l'éclaireur",
     "from": [
       "1042",
       "1042"
@@ -1198,8 +1198,8 @@
   },
   "3145": {
     "name": "Hextech Alternator",
-    "nameFr": "Alternateur Hextech",
     "cost": 1100,
+    "nameFr": "Alternateur Hextech",
     "from": [
       "1052",
       "1052"
@@ -1208,8 +1208,8 @@
   },
   "3146": {
     "name": "Hextech Gunblade",
-    "nameFr": "Pistolame Hextech",
     "cost": 3000,
+    "nameFr": "Pistolame Hextech",
     "from": [
       "1053",
       "3145",
@@ -1221,8 +1221,8 @@
   },
   "3147": {
     "name": "Haunting Guise",
-    "nameFr": "Déguisement hanté",
     "cost": 1300,
+    "nameFr": "Déguisement hanté",
     "from": [
       "1052",
       "1028"
@@ -1232,8 +1232,8 @@
   },
   "3152": {
     "name": "Hextech Rocketbelt",
-    "nameFr": "Ceinture-roquette Hextech",
     "cost": 2650,
+    "nameFr": "Ceinture-roquette Hextech",
     "from": [
       "3145",
       "3067",
@@ -1244,8 +1244,8 @@
   },
   "3153": {
     "name": "Blade of The Ruined King",
-    "nameFr": "Lame du roi déchu",
     "cost": 3200,
+    "nameFr": "Lame du roi déchu",
     "from": [
       "1053",
       "1043",
@@ -1256,8 +1256,8 @@
   },
   "3155": {
     "name": "Hexdrinker",
-    "nameFr": "Hexterminateur",
     "cost": 1300,
+    "nameFr": "Hexterminateur",
     "from": [
       "1036",
       "1033",
@@ -1268,8 +1268,8 @@
   },
   "3156": {
     "name": "Maw of Malmortius",
-    "nameFr": "Gueule de Malmortius",
     "cost": 3100,
+    "nameFr": "Gueule de Malmortius",
     "from": [
       "3155",
       "3133"
@@ -1280,8 +1280,8 @@
   },
   "3157": {
     "name": "Zhonya's Hourglass",
-    "nameFr": "Sablier de Zhonya",
     "cost": 3250,
+    "nameFr": "Sablier de Zhonya",
     "from": [
       "1058",
       "2420"
@@ -1291,8 +1291,8 @@
   },
   "3158": {
     "name": "Ionian Boots of Lucidity",
-    "nameFr": "Bottes de lucidité",
     "cost": 900,
+    "nameFr": "Bottes de lucidité",
     "from": [
       "1001",
       "2022"
@@ -1301,8 +1301,8 @@
   },
   "3161": {
     "name": "Spear of Shojin",
-    "nameFr": "Lance de Shojin",
     "cost": 3100,
+    "nameFr": "Lance de Shojin",
     "from": [
       "1037",
       "2021",
@@ -1313,8 +1313,8 @@
   },
   "3165": {
     "name": "Morellonomicon",
-    "nameFr": "Morellonomicon",
     "cost": 2850,
+    "nameFr": "Morellonomicon",
     "from": [
       "3916",
       "1026",
@@ -1325,8 +1325,8 @@
   },
   "3168": {
     "name": "Immortal Path",
-    "nameFr": "Voie immortelle",
     "cost": 1100,
+    "nameFr": "Voie immortelle",
     "from": [
       "3008"
     ],
@@ -1335,8 +1335,8 @@
   },
   "3170": {
     "name": "Swiftmarch",
-    "nameFr": "Célérité martiale",
     "cost": 1000,
+    "nameFr": "Célérité martiale",
     "from": [
       "3009"
     ],
@@ -1344,8 +1344,8 @@
   },
   "3171": {
     "name": "Crimson Lucidity",
-    "nameFr": "Lucidité pourpre",
     "cost": 900,
+    "nameFr": "Lucidité pourpre",
     "from": [
       "3158"
     ],
@@ -1353,8 +1353,8 @@
   },
   "3172": {
     "name": "Gunmetal Greaves",
-    "nameFr": "Jambières de métal",
     "cost": 1100,
+    "nameFr": "Jambières de métal",
     "from": [
       "3006"
     ],
@@ -1362,8 +1362,8 @@
   },
   "3173": {
     "name": "Chainlaced Crushers",
-    "nameFr": "Broyeuses à chaînes",
     "cost": 1250,
+    "nameFr": "Broyeuses à chaînes",
     "from": [
       "3111"
     ],
@@ -1372,8 +1372,8 @@
   },
   "3174": {
     "name": "Armored Advance",
-    "nameFr": "Avancée blindée",
     "cost": 1200,
+    "nameFr": "Avancée blindée",
     "from": [
       "3047"
     ],
@@ -1382,8 +1382,8 @@
   },
   "3175": {
     "name": "Spellslinger's Shoes",
-    "nameFr": "Chaussures de lanceur de sorts",
     "cost": 1100,
+    "nameFr": "Chaussures de lanceur de sorts",
     "from": [
       "3020"
     ],
@@ -1391,15 +1391,15 @@
   },
   "3177": {
     "name": "Guardian's Blade",
-    "nameFr": "Lame du gardien",
     "cost": 950,
+    "nameFr": "Lame du gardien",
     "ad": 30,
     "hp": 150
   },
   "3179": {
     "name": "Umbral Glaive",
-    "nameFr": "Glaive d'ombre",
     "cost": 2800,
+    "nameFr": "Glaive d'ombre",
     "from": [
       "3134",
       "3133"
@@ -1408,8 +1408,8 @@
   },
   "3181": {
     "name": "Hullbreaker",
-    "nameFr": "Brise-coques",
     "cost": 3000,
+    "nameFr": "Brise-coques",
     "from": [
       "2021",
       "3066",
@@ -1420,16 +1420,16 @@
   },
   "3184": {
     "name": "Guardian's Hammer",
-    "nameFr": "Marteau du gardien",
     "cost": 950,
+    "nameFr": "Marteau du gardien",
     "ad": 25,
     "hp": 150,
     "heal": true
   },
   "3190": {
     "name": "Locket of the Iron Solari",
-    "nameFr": "Médaillon de l'Iron Solari",
     "cost": 2200,
+    "nameFr": "Médaillon de l'Iron Solari",
     "from": [
       "3067",
       "1029",
@@ -1441,8 +1441,8 @@
   },
   "3211": {
     "name": "Spectre's Cowl",
-    "nameFr": "Manteau de spectre",
     "cost": 1250,
+    "nameFr": "Manteau de spectre",
     "from": [
       "1028",
       "1033",
@@ -1453,8 +1453,8 @@
   },
   "3222": {
     "name": "Mikael's Blessing",
-    "nameFr": "Bénédiction de Mikael",
     "cost": 2300,
+    "nameFr": "Bénédiction de Mikael",
     "from": [
       "3067",
       "3114"
@@ -1463,8 +1463,8 @@
   },
   "3302": {
     "name": "Terminus",
-    "nameFr": "Terminus",
     "cost": 3000,
+    "nameFr": "Terminus",
     "from": [
       "3051",
       "1043"
@@ -1473,28 +1473,28 @@
   },
   "3330": {
     "name": "Scarecrow Effigy",
-    "nameFr": "Effigie d'épouvantail",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Effigie d'épouvantail"
   },
   "3340": {
     "name": "Stealth Ward",
-    "nameFr": "Balise camouflée",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Balise camouflée"
   },
   "3363": {
     "name": "Farsight Alteration",
-    "nameFr": "Altération divinatoire",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Altération divinatoire"
   },
   "3364": {
     "name": "Oracle Lens",
-    "nameFr": "Brouilleur oraculaire",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Brouilleur oraculaire"
   },
   "3504": {
     "name": "Ardent Censer",
-    "nameFr": "Encensoir ardent",
     "cost": 2200,
+    "nameFr": "Encensoir ardent",
     "from": [
       "3113",
       "3114"
@@ -1503,8 +1503,8 @@
   },
   "3508": {
     "name": "Essence Reaver",
-    "nameFr": "Faux spectrale",
     "cost": 3050,
+    "nameFr": "Faux spectrale",
     "from": [
       "3057",
       "3133",
@@ -1514,18 +1514,18 @@
   },
   "3599": {
     "name": "Kalista's Black Spear",
-    "nameFr": "Lance noire de Kalista",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Lance noire de Kalista"
   },
   "3600": {
     "name": "Kalista's Black Spear",
-    "nameFr": "Lance noire de Kalista",
-    "cost": 0
+    "cost": 0,
+    "nameFr": "Lance noire de Kalista"
   },
   "3742": {
     "name": "Dead Man's Plate",
-    "nameFr": "Plaque du mort",
     "cost": 2900,
+    "nameFr": "Plaque du mort",
     "from": [
       "3066",
       "1028",
@@ -1536,8 +1536,8 @@
   },
   "3748": {
     "name": "Titanic Hydra",
-    "nameFr": "Hydre titanesque",
     "cost": 3300,
+    "nameFr": "Hydre titanesque",
     "from": [
       "3077",
       "2021",
@@ -1548,8 +1548,8 @@
   },
   "3801": {
     "name": "Crystalline Bracer",
-    "nameFr": "Bracelet cristallin",
     "cost": 800,
+    "nameFr": "Bracelet cristallin",
     "from": [
       "1028",
       "1006"
@@ -1558,8 +1558,8 @@
   },
   "3802": {
     "name": "Lost Chapter",
-    "nameFr": "Chapitre perdu",
     "cost": 1200,
+    "nameFr": "Chapitre perdu",
     "from": [
       "1052",
       "1027",
@@ -1569,8 +1569,8 @@
   },
   "3803": {
     "name": "Catalyst of Aeons",
-    "nameFr": "Catalyseur de l'éternité",
     "cost": 1300,
+    "nameFr": "Catalyseur de l'éternité",
     "from": [
       "1028",
       "1028",
@@ -1580,8 +1580,8 @@
   },
   "3814": {
     "name": "Edge of Night",
-    "nameFr": "Manteau de la nuit",
     "cost": 3000,
+    "nameFr": "Manteau de la nuit",
     "from": [
       "3134",
       "2021"
@@ -1591,13 +1591,13 @@
   },
   "3865": {
     "name": "World Atlas",
-    "nameFr": "Atlas",
-    "cost": 400
+    "cost": 400,
+    "nameFr": "Atlas"
   },
   "3869": {
     "name": "Celestial Opposition",
-    "nameFr": "Opposition céleste",
     "cost": 400,
+    "nameFr": "Opposition céleste",
     "from": [
       "3867"
     ],
@@ -1605,8 +1605,8 @@
   },
   "3870": {
     "name": "Dream Maker",
-    "nameFr": "Rêve éveillé",
     "cost": 400,
+    "nameFr": "Rêve éveillé",
     "from": [
       "3867"
     ],
@@ -1614,8 +1614,8 @@
   },
   "3871": {
     "name": "Zaz'Zak's Realmspike",
-    "nameFr": "Pique dimensionnelle de Zaz'Zak",
     "cost": 400,
+    "nameFr": "Pique dimensionnelle de Zaz'Zak",
     "from": [
       "3867"
     ],
@@ -1623,8 +1623,8 @@
   },
   "3876": {
     "name": "Solstice Sleigh",
-    "nameFr": "Traîneau du solstice",
     "cost": 400,
+    "nameFr": "Traîneau du solstice",
     "from": [
       "3867"
     ],
@@ -1632,8 +1632,8 @@
   },
   "3877": {
     "name": "Bloodsong",
-    "nameFr": "Mélodie du sang",
     "cost": 400,
+    "nameFr": "Mélodie du sang",
     "from": [
       "3867"
     ],
@@ -1641,8 +1641,8 @@
   },
   "3916": {
     "name": "Oblivion Orb",
-    "nameFr": "Orbe de l'oubli",
     "cost": 800,
+    "nameFr": "Orbe de l'oubli",
     "from": [
       "1052"
     ],
@@ -1650,8 +1650,8 @@
   },
   "4005": {
     "name": "Imperial Mandate",
-    "nameFr": "Mandat impérial",
     "cost": 2400,
+    "nameFr": "Mandat impérial",
     "from": [
       "1052",
       "4642",
@@ -1661,8 +1661,8 @@
   },
   "4401": {
     "name": "Force of Nature",
-    "nameFr": "Force de la nature",
     "cost": 2800,
+    "nameFr": "Force de la nature",
     "from": [
       "1057",
       "1028",
@@ -1673,8 +1673,8 @@
   },
   "4628": {
     "name": "Horizon Focus",
-    "nameFr": "Concentration lointaine",
     "cost": 2700,
+    "nameFr": "Concentration lointaine",
     "from": [
       "3108",
       "3108",
@@ -1684,8 +1684,8 @@
   },
   "4629": {
     "name": "Cosmic Drive",
-    "nameFr": "Volonté cosmique",
     "cost": 3000,
+    "nameFr": "Volonté cosmique",
     "from": [
       "3067",
       "3113",
@@ -1696,8 +1696,8 @@
   },
   "4630": {
     "name": "Blighting Jewel",
-    "nameFr": "Joyau putréfiant",
     "cost": 1100,
+    "nameFr": "Joyau putréfiant",
     "from": [
       "1052"
     ],
@@ -1705,8 +1705,8 @@
   },
   "4632": {
     "name": "Verdant Barrier",
-    "nameFr": "Barrière verdoyante",
     "cost": 1600,
+    "nameFr": "Barrière verdoyante",
     "from": [
       "1052",
       "1033",
@@ -1717,8 +1717,8 @@
   },
   "4633": {
     "name": "Riftmaker",
-    "nameFr": "Créateur de failles",
     "cost": 3100,
+    "nameFr": "Créateur de failles",
     "from": [
       "3147",
       "3108"
@@ -1729,8 +1729,8 @@
   },
   "4642": {
     "name": "Bandleglass Mirror",
-    "nameFr": "Miroir en verre de Bandle",
     "cost": 900,
+    "nameFr": "Miroir en verre de Bandle",
     "from": [
       "1004",
       "1052",
@@ -1740,8 +1740,8 @@
   },
   "4645": {
     "name": "Shadowflame",
-    "nameFr": "Flamme-ombre",
     "cost": 3200,
+    "nameFr": "Flamme-ombre",
     "from": [
       "3145",
       "1058"
@@ -1750,8 +1750,8 @@
   },
   "4646": {
     "name": "Stormsurge",
-    "nameFr": "Onde orageuse",
     "cost": 2800,
+    "nameFr": "Onde orageuse",
     "from": [
       "3145",
       "3113"
@@ -1760,8 +1760,8 @@
   },
   "6333": {
     "name": "Death's Dance",
-    "nameFr": "Danse de la mort",
     "cost": 3300,
+    "nameFr": "Danse de la mort",
     "from": [
       "2019",
       "1037",
@@ -1772,8 +1772,8 @@
   },
   "6609": {
     "name": "Chempunk Chainsword",
-    "nameFr": "Épée dentelée chimico-punk",
     "cost": 3000,
+    "nameFr": "Épée dentelée chimico-punk",
     "from": [
       "3123",
       "1011",
@@ -1784,8 +1784,8 @@
   },
   "6610": {
     "name": "Sundered Sky",
-    "nameFr": "Ciel éventré",
     "cost": 3100,
+    "nameFr": "Ciel éventré",
     "from": [
       "2021",
       "3133"
@@ -1795,8 +1795,8 @@
   },
   "6616": {
     "name": "Staff of Flowing Water",
-    "nameFr": "Bâton des flots",
     "cost": 2250,
+    "nameFr": "Bâton des flots",
     "from": [
       "3108",
       "3114"
@@ -1805,8 +1805,8 @@
   },
   "6617": {
     "name": "Moonstone Renewer",
-    "nameFr": "Régénérateur de pierre de lune",
     "cost": 2200,
+    "nameFr": "Régénérateur de pierre de lune",
     "from": [
       "3067",
       "4642"
@@ -1816,8 +1816,8 @@
   },
   "6620": {
     "name": "Echoes of Helia",
-    "nameFr": "Échos d'Helia",
     "cost": 2200,
+    "nameFr": "Échos d'Helia",
     "from": [
       "3067",
       "4642"
@@ -1827,8 +1827,8 @@
   },
   "6621": {
     "name": "Dawncore",
-    "nameFr": "Cœur de l'aube",
     "cost": 2500,
+    "nameFr": "Cœur de l'aube",
     "from": [
       "1026",
       "3114",
@@ -1838,8 +1838,8 @@
   },
   "6631": {
     "name": "Stridebreaker",
-    "nameFr": "Estropieur",
     "cost": 3300,
+    "nameFr": "Estropieur",
     "from": [
       "3077",
       "3044",
@@ -1850,8 +1850,8 @@
   },
   "6653": {
     "name": "Liandry's Torment",
-    "nameFr": "Tourment de Liandry",
     "cost": 3000,
+    "nameFr": "Tourment de Liandry",
     "from": [
       "3147",
       "2508"
@@ -1861,8 +1861,8 @@
   },
   "6655": {
     "name": "Luden's Echo",
-    "nameFr": "Écho de Luden",
     "cost": 2750,
+    "nameFr": "Écho de Luden",
     "from": [
       "3802",
       "3145"
@@ -1871,8 +1871,8 @@
   },
   "6657": {
     "name": "Rod of Ages",
-    "nameFr": "Bâton séculaire",
     "cost": 2600,
+    "nameFr": "Bâton séculaire",
     "from": [
       "1026",
       "3803"
@@ -1882,8 +1882,8 @@
   },
   "6660": {
     "name": "Bami's Cinder",
-    "nameFr": "Cendres de Bami",
     "cost": 900,
+    "nameFr": "Cendres de Bami",
     "from": [
       "1028",
       "2022"
@@ -1892,8 +1892,8 @@
   },
   "6662": {
     "name": "Iceborn Gauntlet",
-    "nameFr": "Gantelet givrant",
     "cost": 2900,
+    "nameFr": "Gantelet givrant",
     "from": [
       "3057",
       "1028",
@@ -1904,8 +1904,8 @@
   },
   "6664": {
     "name": "Hollow Radiance",
-    "nameFr": "Rayonnement du vide",
     "cost": 2800,
+    "nameFr": "Rayonnement du vide",
     "from": [
       "6660",
       "3211"
@@ -1915,8 +1915,8 @@
   },
   "6665": {
     "name": "Jak'Sho, The Protean",
-    "nameFr": "Jak'Sho, le Protéiforme",
     "cost": 3200,
+    "nameFr": "Jak'Sho, le Protéiforme",
     "from": [
       "1011",
       "1031",
@@ -1928,8 +1928,8 @@
   },
   "6670": {
     "name": "Noonquiver",
-    "nameFr": "Carquois zénithien",
     "cost": 1300,
+    "nameFr": "Carquois zénithien",
     "from": [
       "1036",
       "1018"
@@ -1938,8 +1938,8 @@
   },
   "6672": {
     "name": "Kraken Slayer",
-    "nameFr": "Tueur de krakens",
     "cost": 3000,
+    "nameFr": "Tueur de krakens",
     "from": [
       "6690",
       "3051",
@@ -1949,8 +1949,8 @@
   },
   "6673": {
     "name": "Immortal Shieldbow",
-    "nameFr": "Arc-bouclier immortel",
     "cost": 3000,
+    "nameFr": "Arc-bouclier immortel",
     "from": [
       "1037",
       "6670"
@@ -1959,8 +1959,8 @@
   },
   "6675": {
     "name": "Navori Flickerblade",
-    "nameFr": "Tremblelame navori",
     "cost": 2650,
+    "nameFr": "Tremblelame navori",
     "from": [
       "1042",
       "3086",
@@ -1969,8 +1969,8 @@
   },
   "6676": {
     "name": "The Collector",
-    "nameFr": "Percepteur",
     "cost": 3000,
+    "nameFr": "Percepteur",
     "from": [
       "1037",
       "3134",
@@ -1980,8 +1980,8 @@
   },
   "6690": {
     "name": "Rectrix",
-    "nameFr": "Rectrix",
     "cost": 775,
+    "nameFr": "Rectrix",
     "from": [
       "1036"
     ],
@@ -1989,8 +1989,8 @@
   },
   "6692": {
     "name": "Eclipse",
-    "nameFr": "Éclipse",
     "cost": 2900,
+    "nameFr": "Éclipse",
     "from": [
       "3133",
       "1037",
@@ -2000,8 +2000,8 @@
   },
   "6694": {
     "name": "Serylda's Grudge",
-    "nameFr": "Rancune de Serylda",
     "cost": 3000,
+    "nameFr": "Rancune de Serylda",
     "from": [
       "3133",
       "3035"
@@ -2010,8 +2010,8 @@
   },
   "6695": {
     "name": "Serpent's Fang",
-    "nameFr": "Crochet de serpent",
     "cost": 2500,
+    "nameFr": "Crochet de serpent",
     "from": [
       "3134",
       "1037"
@@ -2020,8 +2020,8 @@
   },
   "6696": {
     "name": "Axiom Arc",
-    "nameFr": "Arc axiomatique",
     "cost": 2750,
+    "nameFr": "Arc axiomatique",
     "from": [
       "2020",
       "3133"
@@ -2030,8 +2030,8 @@
   },
   "6697": {
     "name": "Hubris",
-    "nameFr": "Orgueil",
     "cost": 2800,
+    "nameFr": "Orgueil",
     "from": [
       "3134",
       "3133"
@@ -2040,8 +2040,8 @@
   },
   "6698": {
     "name": "Profane Hydra",
-    "nameFr": "Hydre profane",
     "cost": 2850,
+    "nameFr": "Hydre profane",
     "from": [
       "3077",
       "2020"
@@ -2050,8 +2050,8 @@
   },
   "6699": {
     "name": "Voltaic Cyclosword",
-    "nameFr": "Cyclosabre voltaïque",
     "cost": 3000,
+    "nameFr": "Cyclosabre voltaïque",
     "from": [
       "2020",
       "1036",
@@ -2061,8 +2061,8 @@
   },
   "8010": {
     "name": "Bloodletter's Curse",
-    "nameFr": "Malédiction du sanguinaire",
     "cost": 2900,
+    "nameFr": "Malédiction du sanguinaire",
     "from": [
       "3147",
       "3108"
@@ -2072,8 +2072,8 @@
   },
   "8020": {
     "name": "Abyssal Mask",
-    "nameFr": "Masque abyssal",
     "cost": 2650,
+    "nameFr": "Masque abyssal",
     "from": [
       "3067",
       "1057"
